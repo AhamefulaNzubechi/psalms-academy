@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | Psalms Academy</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="/css/style.css">
+
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="/assets/icons/logo.jpeg" alt="Logo" width="50">
+        </div>
+
+        <!-- nav-links -->
+        <nav>
+            <ul>
+                <li><a href="/index.html">Home</a></li>
+                <li><a href="pages/about-us.html">About Us</a></li>
+                <li><a href="pages/programs.html">Programs</a></li>
+                <li><a href="pages/admission.html">Why Us</a></li>
+                <li><a href="pages/gallery.html">Gallery</a></li>
+                <li><a href="pages/contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+
+
+        <button class="enroll">
+            <a href="pages/login.html">Login</a>
+        </button>
+    </header>
+
+
+    <main class="login-container">
+
+        <!-- Left Side: Academy Branding -->
+        <section class="login-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+
+                <span>PSALMS <strong>ACADEMY</strong></span>
+            </a>
+
+            <div class="brand-content">
+                <span class="brand-label">LEARN. CREATE. GROW.</span>
+
+                <h1>Welcome to Your Learning Journey.</h1>
+
+                <p>
+                    Explore your creativity, develop new skills, and
+                    discover your potential through music and technology.
+                </p>
+
+                <div class="brand-features">
+                    <p>
+                        <i class="fa-solid fa-music"></i>
+                        Music Education
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-laptop-code"></i>
+                        Technology Skills
+                    </p>
+
+                    <p>
+                        <i class="fa-solid fa-lightbulb"></i>
+                        Creative Learning
+                    </p>
+                </div>
+            </div>
+
+            <p class="brand-footer">
+                Empowering young minds through music and technology.
+            </p>
+
+        </section>
+
+
+        <!-- Right Side: Login Form -->
+        <section class="login-form-section">
+
+            <div class="login-form-wrapper">
+
+                <a href="/index.html" class="back-home">
+                    <i class="fa-solid fa-arrow-left"></i>
+                    Back to Home
+                </a>
+
+                <div class="login-heading">
+                    <h2>Welcome Back!</h2>
+
+                    <p>
+                        Please enter your details to sign in to your account.
+                    </p>
+                </div>
+
+                <form action="#" method="POST" id="loginForm">
+
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+
+                        <div class="input-box">
+                            <i class="fa-regular fa-envelope"></i>
+
+                            <input type="email" id="email" name="email" placeholder="Enter your email address"
+                                autocomplete="email" required>
+                        </div>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <div class="input-box">
+                            <i class="fa-solid fa-lock"></i>
+
+                            <input type="password" id="password" name="password" placeholder="Enter your password"
+                                autocomplete="current-password" required>
+
+                            <button type="button" class="toggle-password" id="togglePassword"
+                                aria-label="Show password">
+                                <i class="fa-regular fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Remember Me and Forgot Password -->
+                    <div class="login-options">
+
+                        <label class="remember-me">
+                            <input type="checkbox" name="remember">
+                            <span>Remember me</span>
+                        </label>
+
+                        <a href="forgot-password.html" class="forgot-password">
+                            Forgot password?
+                        </a>
+
+                    </div>
+
+                    <!-- Login Button -->
+                    <button type="submit" class="login-button">
+                        Sign In
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+
+                </form>
+
+                <div class="login-divider">
+                    <span>OR</span>
+                </div>
+
+                <p class="register-text">
+                    Don't have an account?
+                    <a href="register.html">Create an account</a>
+                </p>
+
+                <p class="login-note">
+                    <i class="fa-solid fa-shield-halved"></i>
+                    Your learning journey starts here.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER SECTION -->
+    <footer class="footer" id="footer">
+
+        <div class="footer-container">
+
+            <!-- Academy Information -->
+            <div class="footer-column footer-about">
+
+                <a href="#home" class="footer-logo">
+                    <span class="logo-icon">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </span>
+
+                    <span>PSALMS <strong>ACADEMY</strong></span>
+                </a>
+
+                <p>
+                    Inspiring creativity through music and technology.
+                    We help learners develop valuable skills, build
+                    confidence, and discover their potential through
+                    home tutoring and online lessons.
+                </p>
+
+                <!-- Social Media -->
+                <div class="footer-socials">
+
+                    <a href="https://wa.me/2347018542294" target="_blank" rel="noopener noreferrer"
+                        aria-label="WhatsApp">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+
+                    <a href="#contact" aria-label="Contact us">
+                        <i class="fa-solid fa-envelope"></i>
+                    </a>
+
+                    <!-- Replace # with your actual social media URLs -->
+                    <a href="#" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                    <a href="#" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-column">
+
+                <h3>Quick Links</h3>
+
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#programs">Our Programs</a></li>
+                    <li><a href="#courses">Our Courses</a></li>
+                    <li><a href="#why-us">Why Choose Us</a></li>
+                    <li><a href="#gallery">Our Gallery</a></li>
+                    <li><a href="#contact">Contact Us</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Our Programs -->
+            <div class="footer-column">
+
+                <h3>Our Programs</h3>
+
+                <ul class="footer-links">
+                    <li><a href="#courses">Piano & Keyboard</a></li>
+                    <li><a href="#courses">Guitar Lessons</a></li>
+                    <li><a href="#courses">Music Education</a></li>
+                    <li><a href="#courses">Scratch Programming</a></li>
+                    <li><a href="#courses">Web Development</a></li>
+                    <li><a href="#courses">Robotics & STEM</a></li>
+                </ul>
+
+            </div>
+
+            <!-- Contact Information -->
+            <div class="footer-column footer-contact">
+
+                <h3>Get In Touch</h3>
+
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-phone"></i>
+
+                    <a href="https://wa.me/2347018542294" target="_blank" rel="noopener noreferrer">
+                        +234 701 854 2294
+                    </a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <a href="mailto:ahamefulapromise03@gmail.com">
+                        ahamefulapromise03@gmail.com
+                    </a>
+                </div>
+
+                <div class="footer-contact-item">
+                    <i class="fa-solid fa-house-laptop"></i>
+
+                    <p>Home Tutoring & Online Lessons</p>
+                </div>
+
+                <a href="https://wa.me/2347018542294" class="footer-cta" target="_blank" rel="noopener noreferrer">
+                    Enquire Now
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Footer Bottom -->
+        <div class="footer-bottom">
+
+            <p>
+                &copy; <span id="current-year">2026</span>
+                PSALMS ACADEMY. All rights reserved.
+            </p>
+
+            <p class="footer-tagline">
+                Learn. Create. Grow.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- Password Visibility JavaScript -->
+    <script>
+        const passwordInput = document.getElementById("password");
+        const togglePassword = document.getElementById("togglePassword");
+
+        togglePassword.addEventListener("click", function () {
+            const isPassword = passwordInput.type === "password";
+
+            passwordInput.type = isPassword ? "text" : "password";
+
+            this.innerHTML = isPassword
+                ? '<i class="fa-regular fa-eye-slash"></i>'
+                : '<i class="fa-regular fa-eye"></i>';
+
+            this.setAttribute(
+                "aria-label",
+                isPassword ? "Hide password" : "Show password"
+            );
+        });
+
+        document.getElementById("loginForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+
+            alert("Login page design is ready! Connect a backend to authenticate users.");
+        });
+    </script>
+
+</body>
+
+</html>
